@@ -58,5 +58,6 @@ class Follow(models.Model):
         constraints = [
             models.UniqueConstraint(
                 fields=['user', 'following'], name='unique_follow'
-                )
+            )
         ]
+        
